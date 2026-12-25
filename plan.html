@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>زوكا — خطة الموقع</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/index.css">
+<style>
+.doc{max-width:900px}
+.doc h2{font-size:clamp(22px,2.6vw,30px);margin-top:44px}
+.doc h3{font-size:17px;margin-top:26px;color:#F2EFE8}
+.doc p{font-size:14.5px;color:var(--muted);margin-top:10px;line-height:1.85}
+.doc li{font-size:14px;color:var(--muted);padding:6px 0;line-height:1.75}
+.doc li b{color:#DDD8CF}
+.doc ul{padding-inline-start:18px;list-style:disc}
+.tree{font-family:var(--font-latin);font-size:13.5px;color:#CFCAC2;background:#15151A;border:1px solid var(--line);border-radius:14px;padding:20px 22px;line-height:2.1;direction:rtl}
+.tree b{color:#E8B44A}
+.sect{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-top:14px}
+.sect .hd{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:8px}
+.sect .hd h4{font-size:16px}
+.sect .hd span{font-size:11.5px;color:var(--muted);letter-spacing:.1em}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+@media(max-width:820px){.flow{grid-template-columns:1fr 1fr}}
+.flow div{background:#15151A;border:1px solid var(--line);border-radius:12px;padding:14px;font-size:12.5px;color:var(--muted)}
+.flow b{display:block;color:#F2EFE8;font-size:13px;margin-bottom:4px}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">خطة الموقع — مشروع زوكا · <a href="index.html">رجوع للاتجاهات</a></div>
+
+<header style="padding:20px 0;border-bottom:1px solid var(--line)"><div class="wrap between">
+  <div class="logo">
+    <svg viewBox="0 0 240 240" width="34" height="34" aria-hidden="true"><rect x="6" y="6" width="228" height="228" rx="64" fill="#22222A"/><g fill="#F2EFE8"><path d="M90 202 L84 128 L94 82 L150 72 L172 90 L196 104 L192 122 L166 114 L156 106 L152 128 L146 202 Z"/></g><circle cx="141" cy="96" r="9" fill="#E8B44A"/></svg>
+    <div><div class="word" style="font-size:18px">زوكا</div><span class="lat">Site plan</span></div>
+  </div>
+  <a href="index.html" style="font-size:13px;color:#F2EFE8;border-bottom:1px solid var(--accent);padding-bottom:2px">الاتجاهات التلاتة</a>
+</div></header>
+
+<section class="heroX" style="padding:48px 0 10px"><div class="wrap doc">
+  <h1 style="font-size:clamp(28px,3.6vw,42px)">خطة الموقع</h1>
+  <p class="lead">موقع خدمي مجاني أول ٣ شهور، فيه ستور السلام جروب كستور رئيسي، ووظائف، وحرفيين، وإعلانات لأصحاب الأنشطة والشركات، ولينك خدمات على خريطة الجيزة (مستشفيات ودكاترة). الخطة دي مكتوبة بلغة بسيطة عشان تتقري وتتعدّل بسهولة.</p>
+</div></section>
+
+<section class="wrap doc" style="padding-bottom:60px">
+
+  <h2>١. بنية الصفحات</h2>
+  <div class="tree">
+    <div><b>الرئيسية</b> — بحث + الأقسام الخمسة + آخر الإعلانات + شريط «٣ شهور مجانًا»</div>
+    <div><b>/store</b> — ستور السلام جروب: أقسام، منتج، سلة، إتمام الطلب</div>
+    <div><b>/jobs</b> — وظائف: قائمة، صفحة وظيفة، تقديم</div>
+    <div><b>/crafts</b> — حرفيين: قائمة، صفحة حرفي، طلب خدمة</div>
+    <div><b>/ads</b> — إعلانات الأنشطة والشركات: قائمة، إعلان، باقات</div>
+    <div><b>/services</b> — خدمات الجيزة: خريطة، تخصصات، صفحة دكتور/مستشفى</div>
+    <div><b>/join</b> — سجّل نشاطك (٣ شهور مجانًا)</div>
+    <div><b>/dashboard</b> — لوحة التاجر: منتجات، طلبات، إعلانات، حالة الاشتراك</div>
+    <div><b>/about · /contact · /faq · /terms · /privacy</b></div>
+    <div style="color:#8A857D">لوحة إدارة داخلية: مراجعة الإعلانات، الأنشطة، الشكاوى، تقارير</div>
+  </div>
+
+  <h2>٢. الأقسام الخمسة</h2>
+
+  <div class="sect">
+    <div class="hd"><h4>ستور السلام جروب — الستور الرئيسي</h4><span>01</span></div>
+    <ul>
+      <li><b>الصفحات:</b> صفحة الستور، قسم، صفحة منتج، سلة، إتمام الطلب، تتبّع الطلب.</li>
+      <li><b>مهم:</b> سعر واضح وصور حقيقية ومقاسات، و«الاستبدال» مكتوب قبل الدفع.</li>
+      <li><b>قرار مفتوح:</b> الدفع أونلاين ولا عند الاستلام بس؟</li>
+    </ul>
+  </div>
+
+  <div class="sect">
+    <div class="hd"><h4>وظائف</h4><span>02</span></div>
+    <ul>
+      <li><b>الصفحات:</b> قائمة بفلاتر (منطقة، نوع الدوام، خبرة)، صفحة وظيفة، تقديم.</li>
+      <li><b>مهم:</b> كل وظيفة لازم يكون فيها صاحب العمل والراتب والمنطقة، وإلا ما تنشرش.</li>
+      <li><b>قرار مفتوح:</b> التقديم عن طريق الموقع ولا رقم/واتساب صاحب العمل؟</li>
+    </ul>
+  </div>
+
+  <div class="sect">
+    <div class="hd"><h4>حرفيين</h4><span>03</span></div>
+    <ul>
+      <li><b>الصفحات:</b> قائمة حرفيين، صفحة حرفي (شغل، تقييمات، مناطق الخدمة)، طلب خدمة.</li>
+      <li><b>مهم:</b> التقييم والصور أهم من الوصف الطويل.</li>
+      <li><b>قرار مفتوح:</b> تسجيل الحرفي مجاني برضه ٣ شهور ولا مدفوع من الأول؟</li>
+    </ul>
+  </div>
+
+  <div class="sect">
+    <div class="hd"><h4>إعلانات أصحاب الأنشطة والشركات</h4><span>04</span></div>
+    <ul>
+      <li><b>الصفحات:</b> قائمة إعلانات، صفحة إعلان، «اعلن معانا» بباقات.</li>
+      <li><b>مهم:</b> كل إعلان يتّراجع قبل النشر، وفيه سجل حالات (مسودة / مراجعة / منشور / مرفوض).</li>
+      <li><b>قرار مفتوح:</b> مين يراجع الإعلانات؟ ومدة الإعلان كام يوم؟</li>
+    </ul>
+  </div>
+
+  <div class="sect">
+    <div class="hd"><h4>خدمات الجيزة على الخريطة</h4><span>05</span></div>
+    <ul>
+      <li><b>الصفحات:</b> خريطة الجيزة، تخصص (أطفال، أسنان، باطنة…)، صفحة مستشفى/دكتور.</li>
+      <li><b>مهم:</b> فلتر «الأقرب ليّا» + تليفون + مواعيد، والخريطة تبقى سريعة على الموبايل.</li>
+      <li><b>قرار مفتوح:</b> بيانات المستشفيات والدكاترة هتتجمع إزاي؟ (إدخال يدوي في الأول أسهل وأسرع)</li>
+    </ul>
+  </div>
+
+  <h2>٣. «مجاني أول ٣ شهور» — إزاي يظهر في التصميم</h2>
+  <div class="flow">
+    <div><b>١. شارة</b>كارت كل نشاط جديد عليه «مجاني ٣ شهور» — بسيطة، مش بتصرخ.</div>
+    <div><b>٢. تسجيل</b>«ابدأ مجانًا ٣ شهور» من غير كارت دفع. خطوة واحدة.</div>
+    <div><b>٣. عدّاد</b>في لوحة التاجر بس: «باقي X يوم» + شريط تقدم.</div>
+    <div><b>٤. تنبيهات</b>قبل النهاية بـ١٥ يوم و٥ أيام ويوم، ورسالة واضحة بعد كده.</div>
+  </div>
+  <p>مش هنحط عدّاد على الصفحة العامة للزائر — العدّاد بيقلل الثقة. الزائر يشوف «مجاني لأصحاب الأنشطة» بس، والتاريخ والتفاصيل في صفحة التسجيل.</p>
+  <p><b style="color:#E8B44A">قرار مفتوح:</b> الـ٣ شهور تبدأ من التسجيل ولا من أول نشر للنشاط؟ الأفضل من أول نشر — عشان محدش يخسر مدة وهو لسه بيجهّز.</p>
+
+  <h2>٤. المرحلة الأولى وبعدها</h2>
+  <ul>
+    <li><b>المرحلة ١ (أول ٣ شهور):</b> الخمس أقسام + لوحة التاجر + مراجعة الإعلانات + خريطة الجيزة. من غير نقاط ولا إحالات ولا مساعد ذكي.</li>
+    <li><b>بعد كده:</b> النقاط والإحالات، باقات مدفوعة، مساعد ذكي، تطبيق موبايل.</li>
+    <li><b>مهم:</b> كل قسم يتسلّم لوحده ويتجرّب قبل اللي بعده.</li>
+  </ul>
+
+  <h2>٥. قرارات محتاجة رأيك</h2>
+  <div class="open">
+    <div><b>١.</b> الاسم والإملاء: Zooka ولا Zoka؟</div>
+    <div><b>٢.</b> الاتجاه المختار من التلاتة.</div>
+    <div><b>٣.</b> الدفع: أونلاين ولا عند الاستلام؟ وإيه وسايل الدفع اللي تتاح؟</div>
+    <div><b>٤.</b> بعد الـ٣ شهور: النشاط يفضل ظاهر ولا يتوقف؟ والسعر كام؟</div>
+    <div><b>٥.</b> مين يراجع الإعلانات قبل النشر؟</div>
+    <div><b>٦.</b> بيانات المستشفيات والدكاترة: مين يجمعها؟</div>
+  </div>
+
+</div></section>
+
+<footer class="site"><div class="wrap"><div class="legal"><span>© ٢٠٢٦ زوكا — zooka.store</span><span>خطة مبدئية قابلة للتعديل</span></div></div></footer>
+</body></html>

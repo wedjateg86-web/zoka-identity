@@ -1,0 +1,63 @@
+/* ===== الاتجاه ٢ — «زوكا ستور» / دليل المدينة ===== */
+:root{
+  --bg:#F7F7F2; --surface:#FFFFFF; --ink:#1E2523; --muted:#6B756E;
+  --accent:#C8F04B; --accent-ink:#12301F; --accent-soft:#EAF7C9;
+  --primary:#0B3B36; --on-primary:#F2F8F4; --on-accent:#0E2A1A;
+  --tint:#EFF1EA; --line:#E1E5DC; --line-strong:#C9D1C6; --star:#E8A33D;
+  --r-card:14px; --r-btn:10px;
+  --font-display:'IBM Plex Sans Arabic',sans-serif; --font-body:'IBM Plex Sans Arabic',sans-serif; --font-latin:'Space Grotesk',sans-serif;
+}
+.util{background:var(--primary);color:#CFE0DA;font-size:12.5px;padding:7px 0}
+.util .wrap{display:flex;justify-content:space-between;gap:14px}
+.util a{color:#CFE0DA}.util b{color:#fff}
+header.main{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+header.main .wrap{display:flex;align-items:center;gap:22px;padding-top:14px;padding-bottom:14px}
+.logo svg{width:40px;height:40px}
+.logo .word{font-size:22px}
+.searchbar{flex:1;display:flex;align-items:center;gap:10px;background:var(--tint);border:1px solid var(--line);border-radius:10px;padding:10px 14px;color:var(--muted);font-size:14px}
+.searchbar input{border:0;background:none;outline:none;flex:1;font:inherit;color:var(--ink)}
+.hero2{padding:38px 0 30px}
+.hero2 .wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:stretch}
+.hero2 h1{font-size:clamp(28px,3.6vw,44px);line-height:1.25;letter-spacing:-.01em}
+.hero2 .lead{color:var(--muted);font-size:15.5px;margin-top:12px;max-width:46ch}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 14px;transition:.18s}
+.tile:hover{border-color:var(--primary);transform:translateY(-2px);box-shadow:0 8px 20px rgba(11,59,54,.07)}
+.tile .ico{width:38px;height:38px;border-radius:10px;background:var(--accent);display:grid;place-items:center;margin-bottom:10px}
+.tile h3{font-size:15px;margin-bottom:2px}
+.tile span{font-size:11.5px;color:var(--muted)}
+.mappanel{background:var(--primary);border-radius:16px;padding:14px;position:relative;overflow:hidden;min-height:340px;display:flex;flex-direction:column}
+.mappanel .mp-head{color:#D9E7E2;font-size:12.5px;display:flex;justify-content:space-between;padding:2px 4px 10px}
+.mappanel svg{width:100%;flex:1;border-radius:10px}
+.floatcard{background:var(--surface);border-radius:12px;padding:12px 14px;margin-top:12px;box-shadow:0 10px 26px rgba(0,0,0,.16)}
+.floatcard .r{display:flex;justify-content:space-between;font-size:12.5px;padding:5px 0;border-bottom:1px dashed var(--line)}
+.floatcard .r:last-child{border:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chips .chip{background:var(--surface)}
+.chips .chip.on{background:var(--primary);color:#fff;border-color:var(--primary)}
+.prodcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.18s}
+.prodcard:hover{box-shadow:0 10px 24px rgba(11,59,54,.08);transform:translateY(-2px)}
+.prodcard .ratio{background:var(--tint)}
+.prodcard .body{padding:12px 14px 14px}
+.prodcard h4{font-size:14px;font-weight:600}
+.prodcard .meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:12.5px}
+.prodcard .price{color:var(--primary);font-size:15px}
+.joblist{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.joblist .j{display:grid;grid-template-columns:1.6fr 1fr 1fr auto;gap:14px;align-items:center;padding:15px 18px;border-bottom:1px solid var(--line);font-size:13.5px}
+.joblist .j:last-child{border:0}
+.joblist .j:hover{background:var(--tint)}
+.joblist .t{font-weight:600}
+.joblist .m{color:var(--muted);font-size:12.5px}
+.craftcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;gap:12px;align-items:center}
+.craftcard .av{width:52px;height:52px;border-radius:50%;overflow:hidden;flex:none;background:var(--tint)}
+.craftcard h4{font-size:14.5px}
+.craftcard .m{font-size:12px;color:var(--muted)}
+.avail{font-size:11px;font-weight:700;color:#14603F;background:#DCF3E4;border-radius:100px;padding:3px 9px}
+.free2{background:var(--primary);color:#EAF3EE;border-radius:16px;padding:26px 28px;display:grid;grid-template-columns:1.3fr 1fr;gap:26px;align-items:center;margin:52px 0}
+.free2 h3{font-size:26px;color:#fff}
+.free2 p{font-size:13.5px;color:#B9CFC7;margin-top:8px}
+.bar{height:8px;background:rgba(255,255,255,.16);border-radius:100px;overflow:hidden;margin-top:14px}
+.bar i{display:block;height:100%;width:72%;background:var(--accent);border-radius:100px}
+.stats{display:flex;gap:22px;flex-wrap:wrap}
+.stats div b{display:block;font-family:var(--font-latin);font-size:26px;color:#fff;line-height:1.1}
+.stats div span{font-size:11.5px;color:#9FBAB2}
