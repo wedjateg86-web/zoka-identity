@@ -3,145 +3,100 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>زوكا — ٣ اتجاهات هوية + خطة الموقع</title>
+<title>محطة زوكا — تلات معالجات للهوية</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&family=Sora:wght@400;600;700&family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/base.css">
-<link rel="stylesheet" href="assets/css/index.css">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/station.css">
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+.cardx{background:var(--hull);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.cardx .shot{position:relative;height:260px;overflow:hidden;background:#05060C;border-bottom:1px solid var(--line)}
+.cardx .shot iframe{position:absolute;top:0;right:0;width:430px;height:1400px;border:0;transform-origin:top right;transform:scale(.62)}
+.cardx .shot .fade{position:absolute;inset:auto 0 0 0;height:80px;background:linear-gradient(180deg,transparent,var(--hull))}
+.cardx .b{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cardx h3{font-size:21px}
+.cardx .lt{font-family:var(--f-lat);font-size:10px;letter-spacing:.34em;color:var(--muted)}
+.cardx p{font-size:13.5px;color:var(--muted);line-height:1.8}
+.sw{display:flex;gap:6px}
+.sw i{width:24px;height:24px;border-radius:6px;border:1px solid rgba(255,255,255,.14)}
+.meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);border-top:1px solid var(--line2);padding-top:10px;gap:8px}
+.btns{display:flex;gap:8px;margin-top:auto}
+.btns a{flex:1;text-align:center;padding:10px;border-radius:10px;font-size:13px;font-weight:700;border:1px solid var(--line)}
+.btns a.p{background:var(--ion);border-color:var(--ion);color:#fff}
+.arch{margin-top:26px;font-size:13px;color:var(--muted)}
+.arch a{border-bottom:1px solid var(--line);padding-bottom:2px;margin-inline-end:14px;display:inline-block;margin-bottom:8px}
+</style>
 </head>
 <body>
 
-<div class="demo-bar">مشروع زوكا الجديد · zooka.store · موك أب للهوية — <a href="plan.html">خطة الموقع</a></div>
-
-<header style="padding:20px 0;border-bottom:1px solid var(--line)"><div class="wrap between">
-  <div class="logo">
-    <svg viewBox="0 0 240 240" width="38" height="38" aria-hidden="true">
-      <rect x="6" y="6" width="228" height="228" rx="64" fill="#22222A"/>
-      <g fill="#F2EFE8"><path d="M90 202 L84 128 L94 82 L150 72 L172 90 L196 104 L192 122 L166 114 L156 106 L152 128 L146 202 Z"/></g>
-      <circle cx="141" cy="96" r="9" fill="#E8B44A"/>
-    </svg>
-    <div><div class="word" style="font-size:20px">زوكا</div><span class="lat">Identity directions</span></div>
-  </div>
-  <div class="row" style="gap:18px;font-size:13px;color:var(--muted)">
-    <span>٢٥ ديسمبر ٢٠٢٦</span>
-    <a href="plan.html" style="color:#F2EFE8;border-bottom:1px solid var(--accent);padding-bottom:2px">خطة الموقع</a>
-  </div>
+<header class="top"><div class="wrap">
+  <span style="font-size:13px;color:var(--muted)">zooka.store · ٢٥ ديسمبر ٢٠٢٦</span>
+  <span class="mono">STATION IDENTITY · 3 TREATMENTS</span>
 </div></header>
 
-<section class="heroX"><div class="wrap">
-  <h1>مشروع جديد، وهوية جديدة — <span>من أول السطر، ومن غير أي أثر للمشروع القديم.</span></h1>
-  <p class="lead">تلات اتجاهات هوية مختلفة، كل واحد مستقل في الفكرة واللون والخط وشكل اللوجو، ومعاهم شكل الصفحة الرئيسية وخطة الموقع. الدومين <span class="ltr">zooka.store</span>، والاسم النهائي لسه مفتوح: زوكا / زوكا ستور / زوكا ماركت.</p>
-  <div class="facts">
-    <span>دومين: zooka.store</span>
-    <span>موقع خدمي مجاني أول ٣ شهور</span>
-    <span>٥ أقسام: ستور السلام جروب · وظائف · حرفيين · إعلانات · خدمات الجيزة</span>
-    <span>خطوط مجانية من Google Fonts</span>
-    <span>من غير أي أصل مدفوع</span>
-  </div>
-  <div class="banned"><b style="color:#9AD9A6;border-color:#2C4A32;background:#16241A">اتجاهات مش متداولة في السوق المصري</b><b style="color:#9AD9A6;border-color:#2C4A32;background:#16241A">لوجو صقر جديد من غير التماثيل</b><b style="color:#9AD9A6;border-color:#2C4A32;background:#16241A">خطوط وأصول مجانية بالكامل</b></div>
+<section class="cover"><div class="wrap" style="max-width:1120px">
+  <div class="mono">ZOKA STATION</div>
+  <h1 style="font-size:clamp(38px,7vw,76px);margin-top:10px">محطة <span>زوكا</span></h1>
+  <p class="idea">الفكرة واحدة: الموقع محطة فضائية، وكل قسم قطاع عليها، والكائن «زوكا» مضيف المحطة. تحت الفكرة دي تلات معالجات بصرية مختلفة — كل واحدة نظام كامل: لوجو بأكتر من شكل، ألوان بأكوادها، خطوط بنماذج حقيقية، وكارت وأفاتار.</p>
+  <div class="tag">الغلاف مجنون · الصفحات الداخلية نضيفة ومقروءة</div>
 </div></section>
 
-<section class="wrap">
-  <div class="dirgrid">
+<section class="blk" style="border-top:0"><div class="wrap">
+  <div class="cards">
 
-    <article class="dircard">
-      <div class="frame"><iframe src="direction-1.html" title="موك أب الاتجاه ١" loading="lazy" scrolling="no"></iframe><div class="veil"></div></div>
-      <div class="body">
-        <div class="num">اتجاه ٠١</div>
-        <h3>زوكا <small>Zooka · Poster</small></h3>
-        <p>الموقع كأنه ملصق سوق مطبوع: ورق كريمي، حبر أسود، وأحمر طوبي واحد صارخ. فكرة نادرة في السوق المصري اللي كله Gradients وتقنية زرقاء.</p>
-        <div class="swatches"><i style="background:#F5EFE3"></i><i style="background:#14110E"></i><i style="background:#E23A18"></i><i style="background:#5C6B3F"></i><i style="background:#DDD2BE"></i></div>
-        <div class="meta-row"><span>الخطوط: <b>Aref Ruqaa + Almarai</b></span><span><b>Fraunces</b></span></div>
-        <div class="meta-row"><span>اللوجو: ختم دائري فيه رأس صقر بخط واحد</span></div>
-        <div class="go"><a class="p" href="direction-1.html">افتح الموك أب</a></div>
+    <article class="cardx">
+      <div class="shot"><iframe src="station-a.html" loading="lazy" scrolling="no" title="معالجة ١"></iframe><div class="fade"></div></div>
+      <div class="b">
+        <div class="mono">معالجة ٠١</div>
+        <h3>مدار</h3><div class="lt">ZOKA STATION · ORBIT</div>
+        <p>فضاء غامق، أزرق أيوني، وسماوي للبيانات. الصقر جوّه حلقة محطة ومدار. أهدأ التلاتة وأكترها «تقني».</p>
+        <div class="sw"><i style="background:#070A16"></i><i style="background:#101A2E"></i><i style="background:#E9EEF7"></i><i style="background:#5B8CFF"></i><i style="background:#35E0C8"></i><i style="background:#FFB65C"></i></div>
+        <div class="meta"><span>Alexandria + Space Grotesk</span><span>حلقة + مدار</span></div>
+        <div class="btns"><a class="p" href="station-a.html">الهوية</a><a href="station-a-home.html">الرئيسية</a></div>
       </div>
     </article>
 
-    <article class="dircard">
-      <div class="frame"><iframe src="direction-2.html" title="موك أب الاتجاه ٢" loading="lazy" scrolling="no"></iframe><div class="veil"></div></div>
-      <div class="body">
-        <div class="num">اتجاه ٠٢</div>
-        <h3>زوكا ستور <small>Zooka Store · City guide</small></h3>
-        <p>هوية من لافتات المدن ودليل الطرق: أخضر عميق، ليموني إشاري، وشبكة كروت منظمة. الشكل بيقول «منظّم وسريع»، مش «إعلان تخفيضات».</p>
-        <div class="swatches"><i style="background:#F7F7F2"></i><i style="background:#0B3B36"></i><i style="background:#C8F04B"></i><i style="background:#1E2523"></i><i style="background:#E1E5DC"></i></div>
-        <div class="meta-row"><span>الخطوط: <b>IBM Plex Sans Arabic</b></span><span><b>Space Grotesk</b></span></div>
-        <div class="meta-row"><span>اللوجو: رأس صقر مبسّط جوّه مربع، ليموني</span></div>
-        <div class="go"><a class="p" href="direction-2.html">افتح الموك أب</a></div>
+    <article class="cardx">
+      <div class="shot"><iframe src="station-b.html" loading="lazy" scrolling="no" title="معالجة ٢"></iframe><div class="fade"></div></div>
+      <div class="b">
+        <div class="mono">معالجة ٠٢</div>
+        <h3>الرصيف</h3><div class="lt">ZOKA DOCK · INDUSTRIAL</div>
+        <p>محطة شغل: ألواح معدنية، صدأ، ونحاس. الصقر جوّه سداسي بحدود حادة. أقوى التلاتة وأكترها «ورشة كبيرة».</p>
+        <div class="sw"><i style="background:#0D0E11"></i><i style="background:#16181D"></i><i style="background:#F2EFE9"></i><i style="background:#FF6A3D"></i><i style="background:#F2C14E"></i><i style="background:#6FD3C0"></i></div>
+        <div class="meta"><span>Rubik + Chakra Petch</span><span>سداسي معدني</span></div>
+        <div class="btns"><a class="p" href="station-b.html">الهوية</a><a href="station-b-home.html">الرئيسية</a></div>
       </div>
     </article>
 
-    <article class="dircard">
-      <div class="frame"><iframe src="direction-3.html" title="موك أب الاتجاه ٣" loading="lazy" scrolling="no"></iframe><div class="veil"></div></div>
-      <div class="body">
-        <div class="num">اتجاه ٠٣</div>
-        <h3>زوكا ماركت <small>Zooka Market · Night</small></h3>
-        <p>سوق بالليل: خلفية غامقة، إضاءة عنبرية دافية، وكريمي للنص. المنتجات بتلمع، والإحساس فخم من غير ذهبي وأسود مكرر.</p>
-        <div class="swatches"><i style="background:#17131C"></i><i style="background:#2B2033"></i><i style="background:#F2A33C"></i><i style="background:#F4E9D8"></i><i style="background:#8FD6B4"></i></div>
-        <div class="meta-row"><span>الخطوط: <b>Readex Pro</b></span><span><b>Sora</b></span></div>
-        <div class="meta-row"><span>اللوجو: رأس صقر كريمي على مربع غامق، عين عنبرية</span></div>
-        <div class="go"><a class="p" href="direction-3.html">افتح الموك أب</a></div>
+    <article class="cardx">
+      <div class="shot"><iframe src="station-c.html" loading="lazy" scrolling="no" title="معالجة ٣"></iframe><div class="fade"></div></div>
+      <div class="b">
+        <div class="mono">معالجة ٠٣</div>
+        <h3>كوكب زوكا</h3><div class="lt">PLANET ZOKA · PLAYFUL</div>
+        <p>كوكب بنفسجي، مدار ليموني، وأشكال مدوّرة. زوكا هو ساكن الكوكب. ألطف التلاتة وأقربها للجمهور العام.</p>
+        <div class="sw"><i style="background:#130C33"></i><i style="background:#1E1450"></i><i style="background:#F7F0FF"></i><i style="background:#9B7BFF"></i><i style="background:#C9FF4F"></i><i style="background:#FF9ED2"></i></div>
+        <div class="meta"><span>Baloo Bhaijaan 2 + Space Grotesk</span><span>كوكب + مدار</span></div>
+        <div class="btns"><a class="p" href="station-c.html">الهوية</a><a href="station-c-home.html">الرئيسية</a></div>
       </div>
     </article>
 
   </div>
-</section>
 
-<section class="section"><div class="wrap">
-  <div class="section-head"><div><span class="kicker">مقارنة سريعة</span><h2>مين أنسب لمين</h2></div></div>
-  <table class="compare">
-    <thead><tr><th>الاتجاه</th><th>الشخصية</th><th>الأنسب لو</th><th>المخاطرة</th></tr></thead>
-    <tbody>
-      <tr><td><b>١ — زوكا (ملصق)</b></td><td>قريب من الناس، دافي، واثق</td><td>عايزة إحساس «سوق الحي» وثقة أهل الجيزة</td><td>محتاج صور كويسة جدًا، وإلا يبان قديم</td></tr>
-      <tr><td><b>٢ — زوكا ستور (دليل)</b></td><td>منظّم، سريع، خدمي</td><td>عايزة الموقع يبان أداة خدمات مش متجر بس</td><td>أقل «عاطفة»؛ محتاج محتوى منظّم ومحدّث</td></tr>
-      <tr><td><b>٣ — زوكا ماركت (ليل)</b></td><td>فخم، تجاري، لافت</td><td>عايزة المنتجات تبقى هي البطل والإحساس premium</td><td>الأغلى في التنفيذ (صور وطباعة)، وأقل ملاءمة لو الخدمات هي الأساس</td></tr>
-    </tbody>
-  </table>
-
-  <div class="plansum">
-    <div class="box">
-      <h4>«مجاني أول ٣ شهور» — إزاي يظهر في التصميم</h4>
-      <ul>
-        <li><b>شارة على كل نشاط جديد:</b> «مجاني ٣ شهور» جوّه كارت النشاط.</li>
-        <li><b>عدّاد للتاجر بس:</b> في لوحة التحكم «باقي X يوم» + شريط تقدم، من غير عدّاد على الصفحة العامة.</li>
-        <li><b>تسجيل من غير كارت:</b> خطوة واحدة «ابدأ مجانًا ٣ شهور».</li>
-        <li><b>تنبيهات:</b> يوم ٧٥ و٨٥ و٩٠ قبل نهاية المدة.</li>
-      </ul>
-    </div>
-    <div class="box">
-      <h4>خطة الموقع — باختصار</h4>
-      <ul>
-        <li><b>الرئيسية</b> + ٥ أقسام + صفحات النشاط والمنتج والوظيفة.</li>
-        <li><b>ستور السلام جروب:</b> أقسام، منتج، سلة، دفع.</li>
-        <li><b>وظائف / حرفيين / إعلانات:</b> قوائم + صفحة تفاصيل + تقديم أو تواصل.</li>
-        <li><b>خدمات الجيزة:</b> خريطة + تخصصات + صفحة دكتور/مستشفى.</li>
-      </ul>
-      <a class="more" href="plan.html" style="display:inline-block;margin-top:12px;color:#E8B44A">افتح خطة الموقع كاملة</a>
-    </div>
-  </div>
-
-  <div class="open">
-    <div><b>قرار ١ — الاسم والإملاء:</b> نكتبها <b>Zooka</b> (زي الدومين والصفحة الحالية) ولا <b>Zoka</b>؟ الاسم العربي «زوكا» في الحالتين.</div>
-    <div><b>قرار ٢ — الاتجاه:</b> واحد من التلاتة، ولا نخلط (مثلًا ألوان اتجاه + شكل لوجو اتجاه تاني)؟</div>
-    <div><b>قرار ٣ — بعد الـ٣ شهور:</b> النشاط يفضل ظاهر ولا يتوقف؟ والدفع إزاي (كاش، فودافون كاش، InstaPay)؟</div>
+  <div class="panel" style="margin-top:26px">
+    <div class="blk-head" style="margin-bottom:6px"><span class="n">القاعدة</span><h2 style="font-size:20px">الغلاف مجنون، المكنة هادية</h2></div>
+    <p class="lead" style="margin:6px 0 0">اللوجو والأيقونات والألوان والهيرو والحركة: فضاء. لكن صفحات المنتج والوظيفة والدفع تفضل بيضاء ونضيفة ومقروءة — الناس بتحط فيها متجرها وفلوسها.</p>
   </div>
 </div></section>
 
-<footer class="site"><div class="wrap">
-  <div class="legal"><span>© ٢٠٢٦ زوكا — zooka.store · موك أب هوية، مش الموقع النهائي · <a href="credits.html" style="text-decoration:underline">مصادر الصور</a></span><span>صور من Wikimedia Commons برخصة حرة · خطوط Google Fonts مجانية · مفيش أي أصل مدفوع</span></div>
+<footer class="pg"><div class="wrap">
+  <span>© ٢٠٢٦ محطة زوكا — zooka.store</span>
+  <span class="mono">3 TREATMENTS · 1 CONCEPT</span>
 </div></footer>
 
 <script>
-// scale each iframe preview to its card width
-function fitFrames(){
-  document.querySelectorAll('.frame').forEach(function(f){
-    var s = f.clientWidth / 1200;
-    var ifr = f.querySelector('iframe');
-    if (ifr) ifr.style.transform = 'scale(' + s + ')';
-  });
-}
-window.addEventListener('load', fitFrames);
-window.addEventListener('resize', fitFrames);
-fitFrames();
+function fit(){document.querySelectorAll('.shot').forEach(function(f){var s=f.clientWidth/430;var i=f.querySelector('iframe');if(i)i.style.transform='scale('+s+')';});}
+window.addEventListener('load',fit);window.addEventListener('resize',fit);fit();
 </script>
 </body></html>
